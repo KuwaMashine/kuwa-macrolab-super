@@ -1,0 +1,18 @@
+{
+  "release": "2026-12-03",
+  "devices": [
+    {
+      "old": "EMUK MacroLab Super 0.2.amxd",
+      "name": "Kuwa MacroLab Super 0.2.amxd",
+      "title": "MacroLab Super",
+      "slug": "macrolab-super",
+      "group": "macrolab",
+      "published_before_sha256": "1148b22e20666b4bcb73023da95a62839ad67328549b6a69743f404aed2576fd",
+      "sha256": "ba3cd08453cf12cc04dfa5bc3eb2bb0a15bea27dcdba939425edbc1a3bd3d5d8",
+      "bytes": 932750,
+      "repository": "kuwa-macrolab-super",
+      "parameter_identity_preserved": true,
+      "embedded_support_code_preserved": true
+    }
+  ]
+}
